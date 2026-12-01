@@ -122,3 +122,5 @@ This analysis is based on 365 daily entries from the year **2019**, capturing es
 ## ✅ Conclusion
 
 This A/B testing project demonstrates the power of **data-driven marketing**. By systematically comparing ad performance, we delivered actionable insights to optimize future campaigns. Facebook proved to be the stronger platform across key metrics, enabling smarter ad budget decisions.
+
+
